@@ -2,6 +2,8 @@
 
 Advay Goel and Dylan Yu
 
+Note: there exists a .md version of this pdf in our repository, which might be easier to read: https://github.com/agoel2005/6.s894_final_project.
+
 ## Introduction
 
 For memory-bound GPU operations, we commonly use a technique called *kernel fusion* to eliminate redundant memory traffic. When you launch separate kernels, intermediate results must be written to global memory and read back microseconds later. FlashAttention demonstrated this for attention mechanisms: by fusing the QK^T matmul, softmax, and score-value matmul into a single kernel with online computation, it achieved speedups over naive implementations.
